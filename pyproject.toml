@@ -1,0 +1,11 @@
+[project]
+name = "telegram-tracker"
+version = "1.0.0"
+description = "Telegram user monitoring bot with in-memory storage"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "asyncio-throttle>=1.0.2",
+    "telethon>=1.41.2",
+    "python-dotenv>=1.0.0",
+]
